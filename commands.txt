@@ -1,0 +1,65 @@
+repository - a folder
+clone - git clone <_some link_>   
+         (Cloning a repository on our local machine)
+
+status - tell if your cloned repo is up to date or not also vscode will highlight the files in yellow to show if we changed something 
+        
+        git status
+
+there are four status
+
+1. untracked - new files that git dosent yet tracked
+2. modified - changed
+3. staged - file is ready to be commited 
+4. unmodified - unchanged 
+
+
+add - adds new or changed files in your working directory to the git staging area 
+        git add <-file name->\
+
+commit - it is the record of change
+        git commit -m "some message"
+
+Push command 
+push - upload local repo content to remote repo
+
+        git push origin main
+
+
+INTI command 
+init - used to create a new git repo
+
+        git init
+        
+        git remote add origin <-link->
+
+        git remote -v   (to verify)
+
+        git branch      (to check branch)
+
+        git branch -M main          (to rebname branch)
+
+        git push origin main 
+
+
+
+get into directory   cd <file name>
+
+get out of dir        cd..
+
+clear terminal      cls
+
+to see list of folders      ls
+
+to create new sub directory         mkdir <name>
+
+
+
+WORKFLOW     
+        Local git -> Clone -> changes -> add -> commit -> push
+
+
+Git branch 
+        create copy of the main repo 
+        now we have two branches which are independent to any change
+        hence two people can work on their own code without interfering
